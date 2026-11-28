@@ -24,6 +24,9 @@ console.log(appDir)
 // Prints the root directory of your main application
 ```
 
+Use `resolveFilePath(baseDir, path)` from `@itrocks/app-dir` for it.rocks file paths.
+A single leading slash starts at `baseDir`. Two leading slashes start at the filesystem root.
+
 ## How it works
 
 This library determines your application's root directory by resolving the `./node_modules/@itrocks/app-dir/app-dir.js`

@@ -44,5 +44,5 @@
 		"build:cjs": "tsc -p cjs/tsconfig.json",
 		"build:esm": "tsc -p esm/tsconfig.json"
 	},
-	"version": "0.1.1"
+	"version": "0.2.0"
 }
